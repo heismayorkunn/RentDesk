@@ -1,16 +1,69 @@
-# React + Vite
+# RentDesk 🏠
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**A modern property management platform designed to simplify rental operations for landlords and property managers.**
 
-Currently, two official plugins are available:
+RentDesk helps property owners manage properties, tenants, rent payments, expenses, maintenance requests, and lease information from one centralised dashboard.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- **Landlord Dashboard** – Overview of rental income, overdue payments, upcoming lease expirations, and property performance.
+- **Property Management** – Add, manage, and monitor multiple properties and their units.
+- **Tenant Management** – Maintain tenant information and occupancy records.
+- **Rent Tracking** – Monitor rent payments and outstanding balances.
+- **Expense Management** – Record and manage property-related expenses.
+- **Maintenance Management** – Track maintenance requests and their progress.
+- **Rent Reminders** – Generate WhatsApp-ready rent reminder messages.
+- **Lease Management** – Monitor lease periods and upcoming expirations.
+- **Reports & Analytics** – View rental performance and financial summaries.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Built With
 
-## Expanding the Oxlint configuration
+- React
+- JavaScript
+- Vite
+- CSS
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 💻 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/heismayorkunn/RentDesk.git
+```
+
+Navigate into the project:
+
+```bash
+cd RentDesk
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 📌 Project Status
+
+RentDesk is an actively developed property management project. Its core features have been implemented, with further improvements and development ongoing.
+
+## 👨‍💻 Developer
+
+**Isaiah Igbunu Igoh**
+
+Software Developer | Product Builder
+
+- GitHub: [@heismayorkunn](https://github.com/heismayorkunn)
+
+---
+
+_Built to make property management simpler, smarter, and more organised._
